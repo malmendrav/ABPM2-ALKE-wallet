@@ -11,20 +11,18 @@
 
 body.dark-mode {
     --main-bg: linear-gradient(135deg, #140635 0%, #121212 100%);
-    --text-primary: #f8f9fa; /* Blanco/Gris claro */
+    --text-primary: #f8f9fa; 
     --text-secondary: #8df8f3;
     --card-bg: #242424;
     --input-bg: #333333;
     --input-border: #444444;
     --btn-bg: #2e7d32;
     --btn-text: #ffffff;
-    --input-text: #f8f9fa;
-    /*--text-*/
-    
+    --input-text: #f8f9fa; 
 }
 
 body.dark-mode .form-control::placeholder {
-    color: #b0b0b0 !important; /* Un gris claro para que contraste con el fondo #333 */
+    color: #b0b0b0 !important;
     opacity: 1; 
 }
 
