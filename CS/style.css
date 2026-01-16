@@ -1,0 +1,104 @@
+:root {
+    --main-bg: linear-gradient(135deg, #97f359 0%, #e2c416 100%);
+    --text-primary: #040c31;
+    --text-secondary: #6c757d;
+    --card-bg: #ffffff;
+    --input-bg: #ffffff;
+    --input-border: #ced4da;
+    --btn-bg: #98fa8f;
+    --btn-text: #040c31;
+}
+
+body.dark-mode {
+    --main-bg: linear-gradient(135deg, #140635 0%, #121212 100%);
+    --text-primary: #f8f9fa; /* Blanco/Gris claro */
+    --text-secondary: #8df8f3;
+    --card-bg: #242424;
+    --input-bg: #333333;
+    --input-border: #444444;
+    --btn-bg: #2e7d32;
+    --btn-text: #ffffff;
+    --input-text: #f8f9fa;
+    /*--text-*/
+    
+}
+
+body.dark-mode .form-control::placeholder {
+    color: #b0b0b0 !important; /* Un gris claro para que contraste con el fondo #333 */
+    opacity: 1; 
+}
+
+body {
+    background: var(--main-bg) !important;
+    color: var(--text-primary) !important;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    transition: all 0.3s ease;
+}
+
+.card, .list-group-item, .modal-content {
+    background-color: var(--card-bg) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--input-border) !important;
+}
+
+
+.list-group-item strong {
+    color: var(--text-primary) !important;
+}
+
+.list-group-item small {
+    color: var(--text-secondary) !important;
+}
+
+.form-control, .form-select, .input-group-text {
+    background-color: var(--input-bg) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--input-border) !important;
+}
+
+button, .btn-white {
+    background-color: var(--btn-bg) !important;
+    color: var(--btn-text) !important;
+    border: none !important;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+body.dark-mode .text-success { color: #2ecc71 !important; }
+body.dark-mode .text-danger { color: #ff7675 !important; }
+
+.brand-logo {
+    color: var(--text-primary) !important;
+    transition: color 0.3s ease; 
+}
+
+.brand-logo:hover {
+    color: var(--btn-bg) !important; 
+}
+
+
+.navbar {
+    background-color: #e29016 !important; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+.navbar .nav-link {
+    color: var(--text-primary) !important;
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+    color: var(--btn-text) !important;
+    text-decoration: underline;
+}
+
+
+body.dark-mode .navbar {
+    background-color: #242424 !important;
+    border-bottom: 1px solid var(--input-border);
+}
+
+
+
